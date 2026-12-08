@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\aws\\EmployeeManagement\\backend\\EmployeeAPI\\EmployeeAPI.csproj": {}
+    "/src/EmployeeAPI.csproj": {}
   },
   "projects": {
-    "C:\\aws\\EmployeeManagement\\backend\\EmployeeAPI\\EmployeeAPI.csproj": {
+    "/src/EmployeeAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\aws\\EmployeeManagement\\backend\\EmployeeAPI\\EmployeeAPI.csproj",
+        "projectUniqueName": "/src/EmployeeAPI.csproj",
         "projectName": "EmployeeAPI",
-        "projectPath": "C:\\aws\\EmployeeManagement\\backend\\EmployeeAPI\\EmployeeAPI.csproj",
-        "packagesPath": "C:\\Users\\bonju\\.nuget\\packages\\",
-        "outputPath": "C:\\aws\\EmployeeManagement\\backend\\EmployeeAPI\\obj\\",
+        "projectPath": "/src/EmployeeAPI.csproj",
+        "packagesPath": "/root/.nuget/packages/",
+        "outputPath": "/src/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\bonju\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/root/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -24,6 +24,7 @@
         },
         "frameworks": {
           "net10.0": {
+            "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {}
           }
@@ -38,10 +39,11 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
+          "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
             "Microsoft.AspNetCore.OpenApi": {
@@ -82,7 +84,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.109/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
