@@ -1,38 +1,17 @@
 
 services:
-  mysql:
-    image: mysql:8.4
-    container_name: employee-mysql
-    restart: unless-stopped
-    environment:
-      MYSQL_ROOT_PASSWORD: "RootDev123!"
-      MYSQL_DATABASE: employee_management
-      MYSQL_USER: employee_user
-      MYSQL_PASSWORD: "EmployeeDev123!"
-    ports:
-      - "3307:3306"
-    volumes:
-      - mysql_data:/var/lib/mysql
-    healthcheck:
-      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$${MYSQL_ROOT_PASSWORD} --silent"]
-      interval: 10s
-      timeout: 5s
-      retries: 10
 
   backend:
     build:
       context: ./backend/EmployeeAPI
     container_name: employee-api
     restart: unless-stopped
-    depends_on:
-      mysql:
-        condition: service_healthy
+    
     environment:
       ASPNETCORE_ENVIRONMENT: Development
       ASPNETCORE_URLS: http://+:8080
-      ConnectionStrings__DefaultConnection: "Server=mysql;Port=3306;Database=employee_management;User=employee_user;Password=EmployeeDev123!"
+      ConnectionStrings__DefaultConnection: "Server=${DB_HOST};Port=${DB_PORT};Database=${DB_NAME};User=${DB_USER};Password=${DB_PASSWORD}"
     ports:
       - "5000:8080"
 
-volumes:
-  mysql_data:
+
