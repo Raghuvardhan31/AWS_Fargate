@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "EEAObTo+A9E=",
+  "dgSpecHash": "uYIBpp3jbKU=",
   "success": true,
   "projectFilePath": "C:\\aws\\EmployeeManagement\\backend\\EmployeeAPI\\EmployeeAPI.csproj",
   "expectedPackageFiles": [
@@ -23,7 +23,7 @@
     "C:\\Users\\bonju\\.nuget\\packages\\microsoft.extensions.dependencymodel\\9.0.0\\microsoft.extensions.dependencymodel.9.0.0.nupkg.sha512",
     "C:\\Users\\bonju\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
     "C:\\Users\\bonju\\.nuget\\packages\\mono.texttemplating\\3.0.0\\mono.texttemplating.3.0.0.nupkg.sha512",
-    "C:\\Users\\bonju\\.nuget\\packages\\mysqlconnector\\2.4.0\\mysqlconnector.2.4.0.nupkg.sha512",
+    "C:\\Users\\bonju\\.nuget\\packages\\mysqlconnector\\3.0.0\\mysqlconnector.3.0.0.nupkg.sha512",
     "C:\\Users\\bonju\\.nuget\\packages\\pomelo.entityframeworkcore.mysql\\9.0.0\\pomelo.entityframeworkcore.mysql.9.0.0.nupkg.sha512",
     "C:\\Users\\bonju\\.nuget\\packages\\system.codedom\\6.0.0\\system.codedom.6.0.0.nupkg.sha512",
     "C:\\Users\\bonju\\.nuget\\packages\\system.composition\\7.0.0\\system.composition.7.0.0.nupkg.sha512",
@@ -42,18 +42,6 @@
       "warningLevel": 1,
       "filePath": "C:\\aws\\EmployeeManagement\\backend\\EmployeeAPI\\EmployeeAPI.csproj",
       "libraryId": "Microsoft.OpenApi",
-      "targetGraphs": [
-        "net10.0"
-      ]
-    },
-    {
-      "code": "NU1902",
-      "level": "Warning",
-      "message": "Package 'MySqlConnector' 2.4.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-473q-m89c-ghf8",
-      "projectPath": "C:\\aws\\EmployeeManagement\\backend\\EmployeeAPI\\EmployeeAPI.csproj",
-      "warningLevel": 1,
-      "filePath": "C:\\aws\\EmployeeManagement\\backend\\EmployeeAPI\\EmployeeAPI.csproj",
-      "libraryId": "MySqlConnector",
       "targetGraphs": [
         "net10.0"
       ]
